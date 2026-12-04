@@ -1,0 +1,9 @@
+import java.util.Scanner;
+
+public class PrintMiddleDigitOfThreeDigitNumber {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int number = Math.abs(scanner.nextInt());
+        System.out.println((number / 10) % 10);
+    }
+}
