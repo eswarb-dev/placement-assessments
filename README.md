@@ -1,7 +1,7 @@
 # Java Placement Assessment Programs
 
 <p align="center">
-  <strong>75 beginner-friendly Java programs</strong><br>
+  <strong>81 beginner-friendly Java programs</strong><br>
   Printing, arithmetic, decisions, geometry, dates, and unit conversion
 </p>
 
@@ -23,6 +23,7 @@ if needed.
 - [6. Triangle and point checks](#6-triangle-and-point-checks)
 - [7. Year and month checks](#7-year-and-month-checks)
 - [8. Switch-case programs](#8-switch-case-programs)
+- [9. Loop and sequence programs](#9-loop-and-sequence-programs)
 
 ## Getting started
 
@@ -162,3 +163,18 @@ Northern Hemisphere.
 | [WeekdayOrWeekend](java/WeekdayOrWeekend.java) | Classifies day numbers 1–5 as weekdays and 6–7 as weekends. | `6` | `Weekend` |
 | [SeasonByMonth](java/SeasonByMonth.java) | Prints the Northern Hemisphere season for a month number. | `4` | `Spring` |
 | [MiniAtm](java/MiniAtm.java) | Simulates checking a balance, depositing, or withdrawing. Input is initial balance, menu choice (1 = check, 2 = deposit, 3 = withdraw), then an amount for deposit or withdrawal. | `500 3 125` | `New balance: 375.0` |
+
+## 9. Loop and sequence programs
+
+Each program reads a non-negative integer `n`. Sequence programs print one
+number per line, from 1 up to and including `n`. The factorial program
+calculates the product `1 × 2 × ... × n` (`0!` is `1`).
+
+| Program | Description | Input | Example output |
+| --- | --- | --- | --- |
+| [PrintNumbersFromOneToN](java/PrintNumbersFromOneToN.java) | Prints all integers from 1 through `n`. | `5` | `1`<br>`2`<br>`3`<br>`4`<br>`5` |
+| [PrintEvenNumbersUpToN](java/PrintEvenNumbersUpToN.java) | Prints even integers from 1 through `n`. | `7` | `2`<br>`4`<br>`6` |
+| [PrintOddNumbersUpToN](java/PrintOddNumbersUpToN.java) | Prints odd integers from 1 through `n`. | `7` | `1`<br>`3`<br>`5`<br>`7` |
+| [SumOfFirstNNumbers](java/SumOfFirstNNumbers.java) | Calculates the sum of integers from 1 through `n`. | `5` | `15` |
+| [FactorialOfN](java/FactorialOfN.java) | Calculates the product of integers from 1 through `n` (`n!`). | `5` | `120` |
+| [SumOfEvenNumbersUpToN](java/SumOfEvenNumbersUpToN.java) | Calculates the sum of even integers from 1 through `n`. | `10` | `30` |
