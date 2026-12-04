@@ -1,7 +1,7 @@
 # Java Placement Assessment Programs
 
 <p align="center">
-  <strong>70 beginner-friendly Java programs</strong><br>
+  <strong>75 beginner-friendly Java programs</strong><br>
   Printing, arithmetic, decisions, geometry, dates, and unit conversion
 </p>
 
@@ -22,6 +22,7 @@ if needed.
 - [5. Character checks](#5-character-checks)
 - [6. Triangle and point checks](#6-triangle-and-point-checks)
 - [7. Year and month checks](#7-year-and-month-checks)
+- [8. Switch-case programs](#8-switch-case-programs)
 
 ## Getting started
 
@@ -147,3 +148,17 @@ by spaces or newlines.
 | [YearFirstTwoEqualsLastTwo](java/YearFirstTwoEqualsLastTwo.java) | Checks whether a four-digit year's first two digits match its last two. | `2020` | `Equal` |
 | [SameLastDigitOfYears](java/SameLastDigitOfYears.java) | Checks whether two years have the same last digit. | `1994 2024` | `Yes` |
 | [DaysInMonth](java/DaysInMonth.java) | Validates a positive year and month, then prints the month's day count. | `2024 2` (year, month) | `29` |
+
+## 8. Switch-case programs
+
+The grade program uses these bands: A = 90–100, B = 70–89, C = 50–69, and
+Fail = 0–49. Day numbers use Monday = 1 through Sunday = 7. Seasons are for the
+Northern Hemisphere.
+
+| Program | Description | Input | Example output |
+| --- | --- | --- | --- |
+| [ArithmeticCalculatorSwitch](java/ArithmeticCalculatorSwitch.java) | Performs addition, subtraction, multiplication, division, or remainder using the entered operator. | `12 * 3` (first number, operator, second number) | `36.0` |
+| [StudentGrade](java/StudentGrade.java) | Assigns a grade from A to C or Fail based on marks out of 100. | `85` | `B` |
+| [WeekdayOrWeekend](java/WeekdayOrWeekend.java) | Classifies day numbers 1–5 as weekdays and 6–7 as weekends. | `6` | `Weekend` |
+| [SeasonByMonth](java/SeasonByMonth.java) | Prints the Northern Hemisphere season for a month number. | `4` | `Spring` |
+| [MiniAtm](java/MiniAtm.java) | Simulates checking a balance, depositing, or withdrawing. Input is initial balance, menu choice (1 = check, 2 = deposit, 3 = withdraw), then an amount for deposit or withdrawal. | `500 3 125` | `New balance: 375.0` |
