@@ -1,0 +1,14 @@
+import java.util.Scanner;
+
+public class ValidTriangleByAngles {
+    public static void main(String[] args) {
+        try (Scanner scanner = new Scanner(System.in)) {
+            int first = scanner.nextInt();
+            int second = scanner.nextInt();
+            int third = scanner.nextInt();
+            boolean valid = first > 0 && second > 0 && third > 0
+                    && first + second + third == 180;
+            System.out.println(valid ? "Valid triangle" : "Not a valid triangle");
+        }
+    }
+}

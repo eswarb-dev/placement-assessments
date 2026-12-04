@@ -1,9 +1,11 @@
 # Java Placement Assessment Programs
 
 <p align="center">
-  <strong>32 beginner-friendly Java programs</strong><br>
-  Printing, arithmetic, digits, geometry, and unit conversion
+  <strong>68 beginner-friendly Java programs</strong><br>
+  Printing, arithmetic, decisions, geometry, dates, and unit conversion
 </p>
+
+**Last updated: Friday, 4 December 2026**
 
 Each exercise is a standalone Java class in [`java/`](java/). Programs that perform
 calculations read their input from standard input; printing exercises use the
@@ -16,6 +18,10 @@ if needed.
 - [1. Printing and basic output](#1-printing-and-basic-output)
 - [2. Arithmetic and digits](#2-arithmetic-and-digits)
 - [3. Geometry and conversions](#3-geometry-and-conversions)
+- [4. Number comparisons and conditions](#4-number-comparisons-and-conditions)
+- [5. Character checks](#5-character-checks)
+- [6. Triangle and point checks](#6-triangle-and-point-checks)
+- [7. Year and month checks](#7-year-and-month-checks)
 
 ## Getting started
 
@@ -83,3 +89,59 @@ by spaces or newlines.
 | [PerimeterOfSquare](java/PerimeterOfSquare.java) | Calculates square perimeter (`4 × side`). | `4` (side) | `16.0` |
 | [PerimeterOfRectangle](java/PerimeterOfRectangle.java) | Calculates rectangle perimeter (`2 × (length + width)`). | `5 3` (length, width) | `16.0` |
 | [PerimeterOfTriangle](java/PerimeterOfTriangle.java) | Calculates triangle perimeter by adding its three side lengths. | `3 4 5` (side lengths) | `12.0` |
+
+## 4. Number comparisons and conditions
+
+| Program | Description | Input | Example output |
+| --- | --- | --- | --- |
+| [GreatestOfTwoNumbers](java/GreatestOfTwoNumbers.java) | Prints the greater of two integers. | `8 3` | `8` |
+| [SmallestOfTwoNumbers](java/SmallestOfTwoNumbers.java) | Prints the smaller of two integers. | `8 3` | `3` |
+| [OddOrEven](java/OddOrEven.java) | Checks whether an integer is odd or even. | `7` | `Odd` |
+| [DifferenceEvenOrOdd](java/DifferenceEvenOrOdd.java) | Checks the parity of the difference between two integers. | `8 3` | `Odd` |
+| [CheckThreeDigitNumber](java/CheckThreeDigitNumber.java) | Checks whether an integer has exactly three digits. | `-125` | `Three-digit number` |
+| [GreatestOfThreeNumbers](java/GreatestOfThreeNumbers.java) | Prints the greatest of three integers. | `8 3 12` | `12` |
+| [SmallestOfThreeNumbers](java/SmallestOfThreeNumbers.java) | Prints the smallest of three integers. | `8 3 12` | `3` |
+| [LastDigitDivisibleByThree](java/LastDigitDivisibleByThree.java) | Checks whether the last digit is divisible by 3. | `128` | `No` |
+| [OddOrEvenUsingBitwise](java/OddOrEvenUsingBitwise.java) | Checks parity using the least significant bit. | `12` | `Even` |
+| [SumEvenOrOdd](java/SumEvenOrOdd.java) | Checks whether the sum of two integers is odd or even. | `4 7` | `Odd` |
+| [FirstDigitOddOrEvenOfThreeDigitNumber](java/FirstDigitOddOrEvenOfThreeDigitNumber.java) | Checks the parity of the first digit of a three-digit integer. | `583` | `Odd` |
+| [LastDigitOddOrEven](java/LastDigitOddOrEven.java) | Checks the parity of an integer's last digit. | `-123` | `Odd` |
+| [CheckPositiveNegativeOrZero](java/CheckPositiveNegativeOrZero.java) | Classifies an integer as positive, negative, or zero. | `-5` | `Negative` |
+| [DivisibleByThreeAndFive](java/DivisibleByThreeAndFive.java) | Checks divisibility by both 3 and 5. | `30` | `Yes` |
+| [DivisibleByThreeOrSeven](java/DivisibleByThreeOrSeven.java) | Checks divisibility by 3 or 7. | `14` | `Yes` |
+| [DivisibleByTwoAndFiveButNotEight](java/DivisibleByTwoAndFiveButNotEight.java) | Checks divisibility by 2 and 5, but not by 8. | `10` | `Yes` |
+| [SameLastDigit](java/SameLastDigit.java) | Checks whether two integers have the same last digit. | `123 43` | `Yes` |
+| [DigitCountCategory](java/DigitCountCategory.java) | Classifies an integer by whether it has one, two, or three digits. | `-42` | `Two-digit` |
+| [ProductSign](java/ProductSign.java) | Determines whether the product of two integers is positive, negative, or zero. | `-4 3` | `Negative` |
+
+## 5. Character checks
+
+| Program | Description | Input | Example output |
+| --- | --- | --- | --- |
+| [AsciiValueParity](java/AsciiValueParity.java) | Checks whether the input character's numeric character value is odd or even. | `A` | `Odd` |
+| [VowelOrConsonant](java/VowelOrConsonant.java) | Classifies an alphabetic character as a vowel or consonant. | `e` | `Vowel` |
+| [CharacterType](java/CharacterType.java) | Classifies a character as uppercase, lowercase, digit, or special symbol. | `G` | `Uppercase` |
+| [AlphabetCheck](java/AlphabetCheck.java) | Checks whether a character is an alphabetic letter. | `7` | `Not an alphabet` |
+| [DigitCheck](java/DigitCheck.java) | Checks whether a character is a digit. | `7` | `Digit` |
+| [CharactersEqual](java/CharactersEqual.java) | Checks whether two characters are equal. | `a a` | `Equal` |
+
+## 6. Triangle and point checks
+
+| Program | Description | Input | Example output |
+| --- | --- | --- | --- |
+| [TriangleType](java/TriangleType.java) | Validates three side lengths and classifies the triangle by its sides. | `5 5 6` | `Isosceles` |
+| [RightAngledTriangle](java/RightAngledTriangle.java) | Checks whether three valid side lengths form a right-angled triangle. | `3 4 5` | `Right-angled` |
+| [PointQuadrant](java/PointQuadrant.java) | Reports the quadrant, axis, or origin containing a point. | `-2 3` | `Quadrant II` |
+| [ValidTriangleByAngles](java/ValidTriangleByAngles.java) | Checks whether three positive angles sum to 180 degrees. | `60 60 60` | `Valid triangle` |
+| [ValidTriangleBySides](java/ValidTriangleBySides.java) | Checks whether three positive side lengths satisfy the triangle inequality. | `3 4 5` | `Valid triangle` |
+| [SquareOrRectangleFromFourSides](java/SquareOrRectangleFromFourSides.java) | Classifies positive side lengths as a square, rectangle, or neither. | `4 4 4 4` | `Square` |
+
+## 7. Year and month checks
+
+| Program | Description | Input | Example output |
+| --- | --- | --- | --- |
+| [LeapYear](java/LeapYear.java) | Checks whether a positive year is a leap year in the Gregorian calendar. | `2024` | `Leap year` |
+| [CenturyYear](java/CenturyYear.java) | Checks whether a positive year is divisible by 100. | `1900` | `Century year` |
+| [YearFirstTwoEqualsLastTwo](java/YearFirstTwoEqualsLastTwo.java) | Checks whether a four-digit year's first two digits match its last two. | `2020` | `Equal` |
+| [SameLastDigitOfYears](java/SameLastDigitOfYears.java) | Checks whether two years have the same last digit. | `1994 2024` | `Yes` |
+| [DaysInMonth](java/DaysInMonth.java) | Validates a positive year and month, then prints the month's day count. | `2024 2` (year, month) | `29` |

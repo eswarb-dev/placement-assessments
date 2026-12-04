@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class VowelOrConsonant {
+    public static void main(String[] args) {
+        try (Scanner scanner = new Scanner(System.in)) {
+            char character = scanner.next().charAt(0);
+            if (!Character.isLetter(character)) {
+                System.out.println("Not an alphabet");
+            } else if ("aeiou".indexOf(Character.toLowerCase(character)) >= 0) {
+                System.out.println("Vowel");
+            } else {
+                System.out.println("Consonant");
+            }
+        }
+    }
+}
