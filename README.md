@@ -1,7 +1,7 @@
 # Java Placement Assessment Programs
 
 <p align="center">
-  <strong>68 beginner-friendly Java programs</strong><br>
+  <strong>70 beginner-friendly Java programs</strong><br>
   Printing, arithmetic, decisions, geometry, dates, and unit conversion
 </p>
 
@@ -113,6 +113,8 @@ by spaces or newlines.
 | [SameLastDigit](java/SameLastDigit.java) | Checks whether two integers have the same last digit. | `123 43` | `Yes` |
 | [DigitCountCategory](java/DigitCountCategory.java) | Classifies an integer by whether it has one, two, or three digits. | `-42` | `Two-digit` |
 | [ProductSign](java/ProductSign.java) | Determines whether the product of two integers is positive, negative, or zero. | `-4 3` | `Negative` |
+| [AutomorphicTwoDigitNumber](java/AutomorphicTwoDigitNumber.java) | Checks whether a positive two-digit number's square ends in that number. | `25` | `Automorphic` |
+| [NeonNumber](java/NeonNumber.java) | Checks whether a non-negative number equals the sum of the digits of its square. | `9` | `Neon` |
 
 ## 5. Character checks
 
