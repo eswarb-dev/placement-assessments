@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class ArithmeticCalculatorSwitch {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
+            System.out.print("Enter the required input value(s): ");
             double first = scanner.nextDouble();
             char operator = scanner.next().charAt(0);
             double second = scanner.nextDouble();

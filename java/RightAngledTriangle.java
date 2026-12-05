@@ -4,6 +4,7 @@ import java.util.Scanner;
 public class RightAngledTriangle {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
+            System.out.print("Enter the required input value(s): ");
             double[] sides = {scanner.nextDouble(), scanner.nextDouble(), scanner.nextDouble()};
             Arrays.sort(sides);
             double firstSquared = sides[0] * sides[0];

@@ -7,10 +7,9 @@
 
 **Last updated: Saturday, 5 December 2026**
 
-Each exercise is a standalone Java class in [`java/`](java/). Programs that perform
-calculations read their input from standard input; printing exercises use the
-sample values shown below. Replace personal-detail examples with your own values
-if needed.
+Each exercise is a standalone Java class in [`java/`](java/). Programs prompt for
+their input at runtime. The example output shows the result only, without the
+interactive prompt; enter values in the order shown in each table.
 
 ## Contents
 
@@ -43,23 +42,23 @@ java -cp out SumOfTwoNumbers
 ```
 
 Enter the input values in the order shown in the tables. Values can be separated
-by spaces or newlines.
+by spaces or newlines unless the table specifies one value per line.
 
 ## 1. Printing and basic output
 
 | Program | Description | Input | Example output |
 | --- | --- | --- | --- |
-| [PrintTwoNumbers](java/PrintTwoNumbers.java) | Prints two numbers on separate lines. | None | `10`<br>`20` |
-| [PrintCharacterInSingleQuotes](java/PrintCharacterInSingleQuotes.java) | Prints a character surrounded by single quotes. | None | `'A'` |
-| [PrintTwoWordsInDoubleQuotes](java/PrintTwoWordsInDoubleQuotes.java) | Prints two words surrounded by double quotes. | None | `"Hello" "World"` |
-| [PrintDateOfBirth](java/PrintDateOfBirth.java) | Prints a sample date of birth in `DD/MM/YYYY` format. | None | `01/01/2000` |
-| [PrintIntegerWithPlusSign](java/PrintIntegerWithPlusSign.java) | Prints an integer with an explicit sign. | None | `+42` |
-| [PrintPrimitiveSizes](java/PrintPrimitiveSizes.java) | Prints the storage sizes of Java's `char`, `int`, `float`, and `double` types. | None | `char: 2 bytes`<br>`int: 4 bytes`<br>`float: 4 bytes`<br>`double: 8 bytes` |
-| [PrintRollNumberAndName](java/PrintRollNumberAndName.java) | Prints a sample roll number and name in the requested format. | None | `Roll No: 123, Name: John` |
-| [PrintFiveSubjectMarks](java/PrintFiveSubjectMarks.java) | Prints five sample subject marks, one per line. | None | `85`<br>`90`<br>`78`<br>`88`<br>`92` |
-| [PrintBloodGroup](java/PrintBloodGroup.java) | Prints a sample blood group. | None | `O+` |
-| [PrintCurrentTime](java/PrintCurrentTime.java) | Prints the local current time in `HH:mm:ss` format. | None | `14:05:09` (example; changes with the current time) |
-| [PrintAddressOnMultipleLines](java/PrintAddressOnMultipleLines.java) | Prints a sample address on multiple lines using `\n`. | None | `123 Main Street`<br>`Springfield`<br>`USA` |
+| [PrintTwoNumbers](java/PrintTwoNumbers.java) | Reads two numbers and prints each on a separate line. | `10 20` | `10`<br>`20` |
+| [PrintCharacterInSingleQuotes](java/PrintCharacterInSingleQuotes.java) | Reads a character and prints it surrounded by single quotes. | `A` | `'A'` |
+| [PrintTwoWordsInDoubleQuotes](java/PrintTwoWordsInDoubleQuotes.java) | Reads two words and prints them surrounded by double quotes. | `Hello World` | `"Hello" "World"` |
+| [PrintDateOfBirth](java/PrintDateOfBirth.java) | Reads a date of birth and prints it in `DD/MM/YYYY` format. | `1 1 2000` (day, month, year) | `01/01/2000` |
+| [PrintIntegerWithPlusSign](java/PrintIntegerWithPlusSign.java) | Reads an integer and prints it with an explicit sign. | `42` | `+42` |
+| [PrintPrimitiveSizes](java/PrintPrimitiveSizes.java) | Waits for Enter, then prints the storage sizes of Java's `char`, `int`, `float`, and `double` types. | Press Enter | `char: 2 bytes`<br>`int: 4 bytes`<br>`float: 4 bytes`<br>`double: 8 bytes` |
+| [PrintRollNumberAndName](java/PrintRollNumberAndName.java) | Reads a roll number and name, then prints them in the requested format. | `123 John` | `Roll No: 123, Name: John` |
+| [PrintFiveSubjectMarks](java/PrintFiveSubjectMarks.java) | Reads five subject marks and prints each on a new line. | `85 90 78 88 92` | `85`<br>`90`<br>`78`<br>`88`<br>`92` |
+| [PrintBloodGroup](java/PrintBloodGroup.java) | Reads and prints a blood group. | `O+` | `O+` |
+| [PrintCurrentTime](java/PrintCurrentTime.java) | Reads a time and prints it in `HH:mm:ss` format. | `14 5 9` (hour, minute, second) | `14:05:09` |
+| [PrintAddressOnMultipleLines](java/PrintAddressOnMultipleLines.java) | Reads street, city, and country, then prints each on a new line. | `123 Main Street`<br>`Springfield`<br>`USA` (one value per line) | `123 Main Street`<br>`Springfield`<br>`USA` |
 
 ## 2. Arithmetic and digits
 

@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class PointQuadrant {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
+            System.out.print("Enter the required input value(s): ");
             double x = scanner.nextDouble();
             double y = scanner.nextDouble();
             if (x == 0 && y == 0) {

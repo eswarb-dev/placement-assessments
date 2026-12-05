@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class DigitCountCategory {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
+            System.out.print("Enter the required input value(s): ");
             long number = scanner.nextLong();
             if (number >= -9 && number <= 9) {
                 System.out.println("Single-digit");
