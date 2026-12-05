@@ -1,11 +1,11 @@
 # Java Placement Assessment Programs
 
 <p align="center">
-  <strong>81 beginner-friendly Java programs</strong><br>
+  <strong>82 beginner-friendly Java programs</strong><br>
   Printing, arithmetic, decisions, geometry, dates, and unit conversion
 </p>
 
-**Last updated: Friday, 4 December 2026**
+**Last updated: Saturday, 5 December 2026**
 
 Each exercise is a standalone Java class in [`java/`](java/). Programs that perform
 calculations read their input from standard input; printing exercises use the
@@ -178,3 +178,4 @@ calculates the product `1 × 2 × ... × n` (`0!` is `1`).
 | [SumOfFirstNNumbers](java/SumOfFirstNNumbers.java) | Calculates the sum of integers from 1 through `n`. | `5` | `15` |
 | [FactorialOfN](java/FactorialOfN.java) | Calculates the product of integers from 1 through `n` (`n!`). | `5` | `120` |
 | [SumOfEvenNumbersUpToN](java/SumOfEvenNumbersUpToN.java) | Calculates the sum of even integers from 1 through `n`. | `10` | `30` |
+| [ArmStrongNumber](java/ArmStrongNumber.java) | Checks whether a non-negative integer equals the sum of each digit raised to the number of digits. | `153` | `Armstrong Number` |
