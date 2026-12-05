@@ -24,6 +24,13 @@ public class AdamNumber {
     }
 
     private static BigInteger reverseDigits(BigInteger number) {
-        return new BigInteger(new StringBuilder(number.toString()).reverse().toString());
+        BigInteger reversed = BigInteger.ZERO;
+        BigInteger ten = BigInteger.TEN;
+        while (number.compareTo(BigInteger.ZERO) > 0) {
+            BigInteger lastDigit = number.remainder(ten);
+            reversed = reversed.multiply(ten).add(lastDigit);
+            number = number.divide(ten);
+        }
+        return reversed;
     }
 }

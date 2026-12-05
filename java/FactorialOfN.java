@@ -1,4 +1,3 @@
-import java.math.BigInteger;
 import java.util.Scanner;
 
 public class FactorialOfN {
@@ -10,10 +9,14 @@ public class FactorialOfN {
                 System.out.println("Enter a non-negative number");
                 return;
             }
+            if (n > 20) {
+                System.out.println("Enter a number no greater than 20");
+                return;
+            }
 
-            BigInteger factorial = BigInteger.ONE;
-            for (long number = 2; number <= n; number++) {
-                factorial = factorial.multiply(BigInteger.valueOf(number));
+            long factorial = 1;
+            for (int number = 1; number <= n; number++) {
+                factorial *= number;
             }
             System.out.println(factorial);
         }

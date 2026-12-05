@@ -8,7 +8,11 @@ public class YearFirstTwoEqualsLastTwo {
             if (year < 1000 || year > 9999) {
                 System.out.println("Enter a four-digit year");
             } else {
-                System.out.println(year / 100 == year % 100 ? "Equal" : "Not equal");
+                if (year / 100 == year % 100) {
+                    System.out.println("Equal");
+                } else {
+                    System.out.println("Not equal");
+                }
             }
         }
     }

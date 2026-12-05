@@ -7,7 +7,11 @@ public class CheckThreeDigitNumber {
             int number = scanner.nextInt();
             boolean isThreeDigit = (number >= 100 && number <= 999)
                     || (number <= -100 && number >= -999);
-            System.out.println(isThreeDigit ? "Three-digit number" : "Not a three-digit number");
+            if (isThreeDigit) {
+                System.out.println("Three-digit number");
+            } else {
+                System.out.println("Not a three-digit number");
+            }
         }
     }
 }

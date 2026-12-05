@@ -10,13 +10,29 @@ public class StudentGrade {
                 return;
             }
 
-            char grade = switch (marks / 10) {
-                case 10, 9 -> 'A';
-                case 8, 7 -> 'B';
-                case 6, 5 -> 'C';
-                default -> 'F';
-            };
-            System.out.println(grade == 'F' ? "Fail" : grade);
+            char grade;
+            switch (marks / 10) {
+                case 10:
+                case 9:
+                    grade = 'A';
+                    break;
+                case 8:
+                case 7:
+                    grade = 'B';
+                    break;
+                case 6:
+                case 5:
+                    grade = 'C';
+                    break;
+                default:
+                    grade = 'F';
+            }
+
+            if (grade == 'F') {
+                System.out.println("Fail");
+            } else {
+                System.out.println(grade);
+            }
         }
     }
 }

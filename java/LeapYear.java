@@ -9,7 +9,11 @@ public class LeapYear {
                 System.out.println("Invalid year");
             } else {
                 boolean leap = year % 400 == 0 || (year % 4 == 0 && year % 100 != 0);
-                System.out.println(leap ? "Leap year" : "Not a leap year");
+                if (leap) {
+                    System.out.println("Leap year");
+                } else {
+                    System.out.println("Not a leap year");
+                }
             }
         }
     }

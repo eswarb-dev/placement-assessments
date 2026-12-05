@@ -5,7 +5,11 @@ public class DivisibleByThreeAndFive {
         try (Scanner scanner = new Scanner(System.in)) {
             System.out.print("Enter the required input value(s): ");
             int number = scanner.nextInt();
-            System.out.println(number % 3 == 0 && number % 5 == 0 ? "Yes" : "No");
+            if (number % 3 == 0 && number % 5 == 0) {
+                System.out.println("Yes");
+            } else {
+                System.out.println("No");
+            }
         }
     }
 }

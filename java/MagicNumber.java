@@ -20,7 +20,11 @@ public class MagicNumber {
                 reduced = digitSum;
             }
 
-            System.out.println(reduced == 1 ? "Magic Number" : "Not a Magic Number");
+            if (reduced == 1) {
+                System.out.println("Magic Number");
+            } else {
+                System.out.println("Not a Magic Number");
+            }
         }
     }
 }

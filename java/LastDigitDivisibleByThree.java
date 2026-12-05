@@ -6,7 +6,11 @@ public class LastDigitDivisibleByThree {
             System.out.print("Enter the required input value(s): ");
             int number = scanner.nextInt();
             int lastDigit = Math.abs(number % 10);
-            System.out.println(lastDigit % 3 == 0 ? "Yes" : "No");
+            if (lastDigit % 3 == 0) {
+                System.out.println("Yes");
+            } else {
+                System.out.println("No");
+            }
         }
     }
 }

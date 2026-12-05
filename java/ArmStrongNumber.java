@@ -23,7 +23,11 @@ public class ArmStrongNumber {
                 remaining /= 10;
             } while (remaining > 0);
 
-            System.out.println(number == sum ? "Armstrong Number" : "Not Armstrong Number");
+            if (number == sum) {
+                System.out.println("Armstrong Number");
+            } else {
+                System.out.println("Not Armstrong Number");
+            }
         }
     }
 }

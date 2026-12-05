@@ -9,24 +9,31 @@ public class ArithmeticCalculatorSwitch {
             double second = scanner.nextDouble();
 
             switch (operator) {
-                case '+' -> System.out.println(first + second);
-                case '-' -> System.out.println(first - second);
-                case '*' -> System.out.println(first * second);
-                case '/' -> {
+                case '+':
+                    System.out.println(first + second);
+                    break;
+                case '-':
+                    System.out.println(first - second);
+                    break;
+                case '*':
+                    System.out.println(first * second);
+                    break;
+                case '/':
                     if (second == 0) {
                         System.out.println("Cannot divide by zero");
                     } else {
                         System.out.println(first / second);
                     }
-                }
-                case '%' -> {
+                    break;
+                case '%':
                     if (second == 0) {
                         System.out.println("Cannot divide by zero");
                     } else {
                         System.out.println(first % second);
                     }
-                }
-                default -> System.out.println("Invalid operator");
+                    break;
+                default:
+                    System.out.println("Invalid operator");
             }
         }
     }

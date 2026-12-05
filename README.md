@@ -10,6 +10,8 @@
 Each exercise is a standalone Java class in [`java/`](java/). Programs prompt for
 their input at runtime. The example output shows the result only, without the
 interactive prompt; enter values in the order shown in each table.
+The solutions favor explicit beginner-friendly loops, conditions, and classic
+switch statements.
 
 ## Contents
 
@@ -166,8 +168,9 @@ Northern Hemisphere.
 ## 9. Loop and sequence programs
 
 Each program reads a non-negative integer `n`. Sequence programs print one
-number per line, from 1 up to and including `n`. The factorial program
-calculates the product `1 × 2 × ... × n` (`0!` is `1`).
+number per line, from 1 up to and including `n`. The factorial program accepts
+values from 0 to 20 and calculates `1 × 2 × ... × n` (`0!` is `1`); larger
+factorials do not fit in a `long`.
 
 | Program | Description | Input | Example output |
 | --- | --- | --- | --- |
@@ -175,7 +178,7 @@ calculates the product `1 × 2 × ... × n` (`0!` is `1`).
 | [PrintEvenNumbersUpToN](java/PrintEvenNumbersUpToN.java) | Prints even integers from 1 through `n`. | `7` | `2`<br>`4`<br>`6` |
 | [PrintOddNumbersUpToN](java/PrintOddNumbersUpToN.java) | Prints odd integers from 1 through `n`. | `7` | `1`<br>`3`<br>`5`<br>`7` |
 | [SumOfFirstNNumbers](java/SumOfFirstNNumbers.java) | Calculates the sum of integers from 1 through `n`. | `5` | `15` |
-| [FactorialOfN](java/FactorialOfN.java) | Calculates the product of integers from 1 through `n` (`n!`). | `5` | `120` |
+| [FactorialOfN](java/FactorialOfN.java) | Calculates the product of integers from 1 through `n` (`n!`), for `0 ≤ n ≤ 20`. | `5` | `120` |
 | [SumOfEvenNumbersUpToN](java/SumOfEvenNumbersUpToN.java) | Calculates the sum of even integers from 1 through `n`. | `10` | `30` |
 | [ArmStrongNumber](java/ArmStrongNumber.java) | Checks whether a non-negative integer equals the sum of each digit raised to the number of digits. | `153` | `Armstrong Number` |
 | [MagicNumber](java/MagicNumber.java) | Repeatedly adds the digits of a non-negative integer and checks whether the result reduces to 1. | `19` | `Magic Number` |

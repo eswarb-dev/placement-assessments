@@ -5,7 +5,11 @@ public class DigitCheck {
         try (Scanner scanner = new Scanner(System.in)) {
             System.out.print("Enter the required input value(s): ");
             char character = scanner.next().charAt(0);
-            System.out.println(Character.isDigit(character) ? "Digit" : "Not a digit");
+            if (Character.isDigit(character)) {
+                System.out.println("Digit");
+            } else {
+                System.out.println("Not a digit");
+            }
         }
     }
 }

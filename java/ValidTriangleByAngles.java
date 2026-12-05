@@ -9,7 +9,11 @@ public class ValidTriangleByAngles {
             int third = scanner.nextInt();
             boolean valid = first > 0 && second > 0 && third > 0
                     && first + second + third == 180;
-            System.out.println(valid ? "Valid triangle" : "Not a valid triangle");
+            if (valid) {
+                System.out.println("Valid triangle");
+            } else {
+                System.out.println("Not a valid triangle");
+            }
         }
     }
 }

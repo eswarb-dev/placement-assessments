@@ -6,7 +6,11 @@ public class SameLastDigitOfYears {
             System.out.print("Enter the required input value(s): ");
             int firstYear = scanner.nextInt();
             int secondYear = scanner.nextInt();
-            System.out.println(Math.abs(firstYear % 10) == Math.abs(secondYear % 10) ? "Yes" : "No");
+            if (Math.abs(firstYear % 10) == Math.abs(secondYear % 10)) {
+                System.out.println("Yes");
+            } else {
+                System.out.println("No");
+            }
         }
     }
 }

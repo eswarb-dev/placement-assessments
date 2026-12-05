@@ -6,7 +6,11 @@ public class SameLastDigit {
             System.out.print("Enter the required input value(s): ");
             int first = scanner.nextInt();
             int second = scanner.nextInt();
-            System.out.println(Math.abs(first % 10) == Math.abs(second % 10) ? "Yes" : "No");
+            if (Math.abs(first % 10) == Math.abs(second % 10)) {
+                System.out.println("Yes");
+            } else {
+                System.out.println("No");
+            }
         }
     }
 }

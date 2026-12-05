@@ -5,7 +5,11 @@ public class CenturyYear {
         try (Scanner scanner = new Scanner(System.in)) {
             System.out.print("Enter the required input value(s): ");
             int year = scanner.nextInt();
-            System.out.println(year > 0 && year % 100 == 0 ? "Century year" : "Not a century year");
+            if (year > 0 && year % 100 == 0) {
+                System.out.println("Century year");
+            } else {
+                System.out.println("Not a century year");
+            }
         }
     }
 }

@@ -1,4 +1,3 @@
-import java.math.BigInteger;
 import java.util.Scanner;
 
 public class SumOfEvenNumbersUpToN {
@@ -11,9 +10,9 @@ public class SumOfEvenNumbersUpToN {
                 return;
             }
 
-            BigInteger sum = BigInteger.ZERO;
+            long sum = 0;
             for (long number = 2; number <= n; number += 2) {
-                sum = sum.add(BigInteger.valueOf(number));
+                sum += number;
             }
             System.out.println(sum);
         }

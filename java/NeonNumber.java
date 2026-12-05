@@ -14,7 +14,11 @@ public class NeonNumber {
                     digitSum += square % 10;
                     square /= 10;
                 }
-                System.out.println(digitSum == number ? "Neon" : "Not neon");
+                if (digitSum == number) {
+                    System.out.println("Neon");
+                } else {
+                    System.out.println("Not neon");
+                }
             }
         }
     }

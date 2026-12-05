@@ -6,7 +6,11 @@ public class GreatestOfTwoNumbers {
             System.out.print("Enter the required input value(s): ");
             int first = scanner.nextInt();
             int second = scanner.nextInt();
-            System.out.println(Math.max(first, second));
+            if (first > second) {
+                System.out.println(first);
+            } else {
+                System.out.println(second);
+            }
         }
     }
 }

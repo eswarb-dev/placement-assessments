@@ -7,7 +7,14 @@ public class SmallestOfThreeNumbers {
             int first = scanner.nextInt();
             int second = scanner.nextInt();
             int third = scanner.nextInt();
-            System.out.println(Math.min(first, Math.min(second, third)));
+            int smallest = first;
+            if (second < smallest) {
+                smallest = second;
+            }
+            if (third < smallest) {
+                smallest = third;
+            }
+            System.out.println(smallest);
         }
     }
 }

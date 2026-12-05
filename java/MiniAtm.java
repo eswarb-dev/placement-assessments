@@ -13,16 +13,19 @@ public class MiniAtm {
             }
 
             switch (choice) {
-                case 1 -> System.out.println(balance);
-                case 2 -> {
+                case 1:
+                    System.out.println(balance);
+                    break;
+                case 2: {
                     double amount = scanner.nextDouble();
                     if (amount <= 0) {
                         System.out.println("Invalid amount");
                     } else {
                         System.out.println("New balance: " + (balance + amount));
                     }
+                    break;
                 }
-                case 3 -> {
+                case 3: {
                     double amount = scanner.nextDouble();
                     if (amount <= 0) {
                         System.out.println("Invalid amount");
@@ -31,8 +34,10 @@ public class MiniAtm {
                     } else {
                         System.out.println("New balance: " + (balance - amount));
                     }
+                    break;
                 }
-                default -> System.out.println("Invalid choice");
+                default:
+                    System.out.println("Invalid choice");
             }
         }
     }

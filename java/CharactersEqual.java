@@ -6,7 +6,11 @@ public class CharactersEqual {
             System.out.print("Enter the required input value(s): ");
             char first = scanner.next().charAt(0);
             char second = scanner.next().charAt(0);
-            System.out.println(first == second ? "Equal" : "Not equal");
+            if (first == second) {
+                System.out.println("Equal");
+            } else {
+                System.out.println("Not equal");
+            }
         }
     }
 }

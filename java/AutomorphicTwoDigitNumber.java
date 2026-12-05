@@ -9,7 +9,11 @@ public class AutomorphicTwoDigitNumber {
                 System.out.println("Enter a two-digit positive number");
             } else {
                 int square = number * number;
-                System.out.println(square % 100 == number ? "Automorphic" : "Not automorphic");
+                if (square % 100 == number) {
+                    System.out.println("Automorphic");
+                } else {
+                    System.out.println("Not automorphic");
+                }
             }
         }
     }

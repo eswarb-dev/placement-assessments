@@ -6,7 +6,11 @@ public class AsciiValueParity {
             System.out.print("Enter the required input value(s): ");
             char character = scanner.next().charAt(0);
             int value = character;
-            System.out.println(value % 2 == 0 ? "Even" : "Odd");
+            if (value % 2 == 0) {
+                System.out.println("Even");
+            } else {
+                System.out.println("Odd");
+            }
         }
     }
 }

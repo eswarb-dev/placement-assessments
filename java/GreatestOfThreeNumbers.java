@@ -7,7 +7,14 @@ public class GreatestOfThreeNumbers {
             int first = scanner.nextInt();
             int second = scanner.nextInt();
             int third = scanner.nextInt();
-            System.out.println(Math.max(first, Math.max(second, third)));
+            int greatest = first;
+            if (second > greatest) {
+                greatest = second;
+            }
+            if (third > greatest) {
+                greatest = third;
+            }
+            System.out.println(greatest);
         }
     }
 }
