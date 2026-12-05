@@ -1,7 +1,7 @@
 # Java Placement Assessment Programs
 
 <p align="center">
-  <strong>85 beginner-friendly Java programs</strong><br>
+  <strong>86 beginner-friendly Java programs</strong><br>
   Printing, arithmetic, decisions, geometry, dates, and unit conversion
 </p>
 
@@ -25,6 +25,7 @@ switch statements.
 - [7. Year and month checks](#7-year-and-month-checks)
 - [8. Switch-case programs](#8-switch-case-programs)
 - [9. Loop and sequence programs](#9-loop-and-sequence-programs)
+- [10. Hollow grid patterns](#10-hollow-grid-patterns)
 
 ## Getting started
 
@@ -184,3 +185,27 @@ factorials do not fit in a `long`.
 | [MagicNumber](java/MagicNumber.java) | Repeatedly adds the digits of a non-negative integer and checks whether the result reduces to 1. | `19` | `Magic Number` |
 | [AdamNumber](java/AdamNumber.java) | Checks whether the square of a number's reverse equals the reverse of its square. | `12` | `Adam Number` |
 | [StrongNumber](java/StrongNumber.java) | Checks whether the sum of the factorials of a non-negative integer's digits equals the number. | `145` | `Strong Number` |
+
+## 10. Hollow grid patterns
+
+[HollowGridPatterns](java/HollowGridPatterns.java) draws the 18 requested patterns
+using an `n × n` grid. Enter an odd `n` for centered diagonals, then choose a
+pattern number from 1 to 18, or enter `0` to print all patterns in order.
+
+Example input (`n = 5`, print pattern 1):
+
+```text
+5
+1
+```
+
+Example output:
+
+```text
+Pattern 1:
+*
+* *
+*   *
+*     *
+* * * * *
+```
