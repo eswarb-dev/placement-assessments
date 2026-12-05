@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class MagicNumber {
+    public static void main(String[] args) {
+        try (Scanner scanner = new Scanner(System.in)) {
+            int number = scanner.nextInt();
+            if (number < 0) {
+                System.out.println("Enter a non-negative number");
+                return;
+            }
+
+            int reduced = number;
+            while (reduced > 9) {
+                int digitSum = 0;
+                while (reduced > 0) {
+                    digitSum += reduced % 10;
+                    reduced /= 10;
+                }
+                reduced = digitSum;
+            }
+
+            System.out.println(reduced == 1 ? "Magic Number" : "Not a Magic Number");
+        }
+    }
+}

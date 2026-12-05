@@ -1,7 +1,7 @@
 # Java Placement Assessment Programs
 
 <p align="center">
-  <strong>82 beginner-friendly Java programs</strong><br>
+  <strong>84 beginner-friendly Java programs</strong><br>
   Printing, arithmetic, decisions, geometry, dates, and unit conversion
 </p>
 
@@ -179,3 +179,5 @@ calculates the product `1 × 2 × ... × n` (`0!` is `1`).
 | [FactorialOfN](java/FactorialOfN.java) | Calculates the product of integers from 1 through `n` (`n!`). | `5` | `120` |
 | [SumOfEvenNumbersUpToN](java/SumOfEvenNumbersUpToN.java) | Calculates the sum of even integers from 1 through `n`. | `10` | `30` |
 | [ArmStrongNumber](java/ArmStrongNumber.java) | Checks whether a non-negative integer equals the sum of each digit raised to the number of digits. | `153` | `Armstrong Number` |
+| [MagicNumber](java/MagicNumber.java) | Repeatedly adds the digits of a non-negative integer and checks whether the result reduces to 1. | `19` | `Magic Number` |
+| [AdamNumber](java/AdamNumber.java) | Checks whether the square of a number's reverse equals the reverse of its square. | `12` | `Adam Number` |
