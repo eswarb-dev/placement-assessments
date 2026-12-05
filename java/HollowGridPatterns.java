@@ -41,66 +41,31 @@ public class HollowGridPatterns {
                 boolean onRight = column == size;
                 boolean onMainDiagonal = row == column;
                 boolean onOtherDiagonal = row + column == size + 1;
-                boolean printStar = false;
+                boolean printStar;
 
                 switch (pattern) {
-                    case 1:
-                        printStar = onLeft || onBottom || onMainDiagonal;
-                        break;
-                    case 2:
-                        printStar = onRight || onBottom || onOtherDiagonal;
-                        break;
-                    case 3:
-                        printStar = onTop || onLeft || onOtherDiagonal;
-                        break;
-                    case 4:
-                        printStar = onTop || onRight || onMainDiagonal;
-                        break;
-                    case 5:
-                        printStar = onLeft || onBottom || onOtherDiagonal;
-                        break;
-                    case 6:
-                        printStar = onTop || onRight || onOtherDiagonal;
-                        break;
-                    case 7:
-                        printStar = onTop || onLeft || onMainDiagonal;
-                        break;
-                    case 8:
-                        printStar = onBottom || onRight || onMainDiagonal;
-                        break;
-                    case 9:
-                        printStar = onLeft || onBottom || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 10:
-                        printStar = onTop || onRight || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 11:
-                        printStar = onTop || onLeft || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 12:
-                        printStar = onBottom || onRight || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 13:
-                        printStar = onLeft || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 14:
-                        printStar = onRight || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 15:
-                        printStar = onTop || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 16:
-                        printStar = onBottom || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 17:
-                        printStar = onLeft || onRight || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    case 18:
-                        printStar = onTop || onBottom || onMainDiagonal || onOtherDiagonal;
-                        break;
-                    default:
+                    case 1 -> printStar = onLeft || onBottom || onMainDiagonal;
+                    case 2 -> printStar = onRight || onBottom || onOtherDiagonal;
+                    case 3 -> printStar = onTop || onLeft || onOtherDiagonal;
+                    case 4 -> printStar = onTop || onRight || onMainDiagonal;
+                    case 5 -> printStar = onLeft || onBottom || onOtherDiagonal;
+                    case 6 -> printStar = onTop || onRight || onOtherDiagonal;
+                    case 7 -> printStar = onTop || onLeft || onMainDiagonal;
+                    case 8 -> printStar = onBottom || onRight || onMainDiagonal;
+                    case 9 -> printStar = onLeft || onBottom || onMainDiagonal || onOtherDiagonal;
+                    case 10 -> printStar = onTop || onRight || onMainDiagonal || onOtherDiagonal;
+                    case 11 -> printStar = onTop || onLeft || onMainDiagonal || onOtherDiagonal;
+                    case 12 -> printStar = onBottom || onRight || onMainDiagonal || onOtherDiagonal;
+                    case 13 -> printStar = onLeft || onMainDiagonal || onOtherDiagonal;
+                    case 14 -> printStar = onRight || onMainDiagonal || onOtherDiagonal;
+                    case 15 -> printStar = onTop || onMainDiagonal || onOtherDiagonal;
+                    case 16 -> printStar = onBottom || onMainDiagonal || onOtherDiagonal;
+                    case 17 -> printStar = onLeft || onRight || onMainDiagonal || onOtherDiagonal;
+                    case 18 -> printStar = onTop || onBottom || onMainDiagonal || onOtherDiagonal;
+                    default -> {
                         System.out.println("Invalid pattern number");
                         return;
+                    }
                 }
 
                 if (printStar) {
